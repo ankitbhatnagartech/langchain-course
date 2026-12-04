@@ -622,6 +622,7 @@ dependencies = [
     { name = "langchain" },
     { name = "langchain-groq" },
     { name = "langchain-tavily" },
+    { name = "pydantic" },
     { name = "python-dotenv" },
     { name = "tavily-python" },
 ]
@@ -633,6 +634,7 @@ requires-dist = [
     { name = "langchain", specifier = ">=1.5.2" },
     { name = "langchain-groq", specifier = ">=1.2.1" },
     { name = "langchain-tavily", specifier = ">=0.2.18" },
+    { name = "pydantic", specifier = ">=2.14.4" },
     { name = "python-dotenv", specifier = ">=1.2.4" },
     { name = "tavily-python", specifier = ">=0.8.5" },
 ]
