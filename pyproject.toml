@@ -9,8 +9,5 @@ dependencies = [
     "isort>=9.0.2",
     "langchain>=1.5.2",
     "langchain-groq>=1.2.1",
-    "langchain-tavily>=0.2.18",
-    "pydantic>=2.14.4",
     "python-dotenv>=1.2.4",
-    "tavily-python>=0.8.5",
 ]
